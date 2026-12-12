@@ -1,10 +1,8 @@
 import { useEffect, useState } from 'react';
 import {
   ArrowUpRight,
-  Calendar,
   ChevronLeft,
   ChevronRight,
-  Clock,
   Gift,
   Maximize2,
   X,
@@ -61,8 +59,8 @@ export default function App() {
   return (
     <div className="min-h-screen academic-grid-bg flex justify-center">
       <div className="w-full max-w-[560px] min-h-screen px-5 sm:px-8 pt-5 pb-12 flex flex-col items-center">
-        {/* Top corner Ravnaq logo + event schedule bar */}
-        <header className="w-full mb-7 space-y-4">
+        {/* Top corner Ravnaq logo + format bar */}
+        <header className="w-full mb-7">
           <div className="flex items-center justify-between gap-4 pb-3.5 border-b border-white/10">
             <a
               href={LIVE_LESSON_CONFIG.telegramChannelUrl}
@@ -85,18 +83,6 @@ export default function App() {
 
             <div className="text-xs sm:text-sm font-medium text-[#F5A623] whitespace-nowrap shrink-0">
               {LIVE_LESSON_CONFIG.eventFormat}
-            </div>
-          </div>
-
-          <div className="flex items-center justify-between gap-2 text-xs sm:text-sm">
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0F1733] border border-[#F5A623]/25 text-[#F8FAFC] font-medium whitespace-nowrap">
-              <Calendar className="w-4 h-4 text-[#F5A623]" aria-hidden="true" />
-              <span>{LIVE_LESSON_CONFIG.eventDate}</span>
-            </div>
-
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0F1733] border border-[#F5A623]/25 text-[#F8FAFC] font-mono font-medium whitespace-nowrap tabular-nums">
-              <Clock className="w-4 h-4 text-[#F5A623]" aria-hidden="true" />
-              <span>{LIVE_LESSON_CONFIG.eventTime}</span>
             </div>
           </div>
         </header>

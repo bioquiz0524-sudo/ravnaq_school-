@@ -15,9 +15,7 @@ export interface LiveLessonConfig {
   instructorRole: string;
   instructorPhotoSrc: string;
   telegramChannelUrl: string;
-  eventDate: string;
   eventFormat: string;
-  eventTime: string;
   headlineStart: string;
   headlineHighlight: string;
   subheadline: string;
@@ -46,15 +44,13 @@ export const LIVE_LESSON_CONFIG: LiveLessonConfig = {
   instructorRole: 'Biologiya fani ustozi',
   instructorPhotoSrc: '/assets/aistudio/IMG_20261122_154431_112_364eee59.jpg',
   telegramChannelUrl: 'https://t.me/+JmK7bEWAQH83ZDVi',
-  eventDate: '5–6-dekabr',
-  eventFormat: 'Bepul jonli vebinar',
-  eventTime: '20:00',
+  eventFormat: 'Bepul online dars',
   headlineStart: 'Biologiyadan milliy sertifikatga tayyorlanayotgan bo‘lsangiz,',
   headlineHighlight: 'bu xatoni hoziroq to‘xtating!',
-  subheadline: 'Xatolarni batafsil vebinarda tahlil qilamiz.',
+  subheadline: 'Xatolarni batafsil online darsda tahlil qilamiz.',
   badgeText: 'A+',
   giftLabel: 'A+ qo‘llanma',
-  ctaLabel: 'Bepul vebinarga qatnashish',
+  ctaLabel: 'Bepul online darsga qatnashish',
   ctaHint: 'Telegram ochilgach «Qo‘shilish» tugmasini bosing',
   giftBannerPrefix: 'Kanalga qo‘shilganlarga',
   giftBannerHighlight: 'A+ tayyor qo‘llanmasi',
@@ -125,5 +121,5 @@ export const LIVE_LESSON_CONFIG: LiveLessonConfig = {
       writtenScore: '71.49',
     },
   ],
-  footerText: '© Boburmirzo Yunusboyev · Ravnaq O‘quv Markazi · 5–6-dekabr, 20:00',
+  footerText: '© Boburmirzo Yunusboyev · Ravnaq O‘quv Markazi',
 };
