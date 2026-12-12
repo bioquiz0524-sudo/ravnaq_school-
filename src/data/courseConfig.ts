@@ -43,7 +43,7 @@ export const LIVE_LESSON_CONFIG: LiveLessonConfig = {
   instructorName: 'Boburmirzo Yunusboyev',
   instructorRole: 'Biologiya fani ustozi',
   instructorPhotoSrc: '/assets/aistudio/IMG_20261122_154431_112_364eee59.jpg',
-  telegramChannelUrl: 'https://t.me/+JmK7bEWAQH83ZDVi',
+  telegramChannelUrl: 'https://t.me/kurs_masala',
   eventFormat: 'Bepul online dars',
   headlineStart: 'Biologiyadan milliy sertifikatga tayyorlanayotgan bo‘lsangiz,',
   headlineHighlight: 'bu xatoni hoziroq to‘xtating!',
